@@ -18,7 +18,8 @@ class ReleasePageTests(unittest.TestCase):
     def test_each_artifact_has_original_and_both_optional_mirrors(self):
         filenames = {
             "ipa": "tvs-selfsign-1.2.3.ipa",
-            "dmg": "tvs-1.2.3.dmg",
+            "dmg": "tvs-1.2.3-arm64.dmg",
+            "dmg-intel": "tvs-1.2.3-x86_64.dmg",
             **{abi: f"tvs-1.2.3-{abi}.apk" for abi in ("arm64-v8a", "armeabi-v7a", "x86_64")},
         }
         files = {kind: {"name": name, "sha256": str(i) * 64}
@@ -47,6 +48,7 @@ class ReleasePageTests(unittest.TestCase):
                 {
                     "ipa": {"name": "tvs-selfsign-2.0.0.ipa", "size": 34, "sha256": "a" * 64},
                     "dmg": {"name": "tvs-2.0.0.dmg", "size": 41, "sha256": "b" * 64},
+                    "dmg-intel": {"name": "tvs-2.0.0-x86_64.dmg", "size": 42, "sha256": "e" * 64},
                     "arm64-v8a": {"name": "tvs-2.0.0-arm64-v8a.apk", "size": 32, "sha256": "c" * 64},
                 }
             ),
@@ -134,7 +136,7 @@ class ReleasePageTests(unittest.TestCase):
         self.assertNotIn("1.9.0", output)
         self.assertNotIn("旧内容", output)
         self.assertIn("### 2.0.0 更新内容", output)
-        self.assertEqual(output.count("| 2.0.0 (build 1)"), 3)
+        self.assertEqual(output.count("| 2.0.0 (build 1)"), 4)
 
     def test_site_update_links_to_latest_readme_section(self):
         site = self.temp / "index.html"

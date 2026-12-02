@@ -3,6 +3,12 @@
 from html import escape
 
 REPO = 'yuluoos/TVBox-tvs'
+MAC_LABELS = {'dmg': 'Apple Silicon', 'dmg-intel': 'Intel'}
+ANDROID_UPGRADE = (
+    '官方 1.2.8 起使用同一签名，可覆盖安装并保留本地数据。'
+    '1.2.7 及更早官方版本的签名密钥已丢失，升级前请先保存订阅地址和需要保留的信息，'
+    '再卸载旧版、安装新版。卸载会清除本机订阅配置、播放记录和设置。'
+)
 MIRRORS = (
     ('GHFast', 'https://ghfast.top/'),
     ('GH-Proxy', 'https://gh-proxy.org/'),

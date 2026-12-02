@@ -64,7 +64,9 @@ collect() { # <源文件> <目标文件名>
 }
 
 collect "$SRC/build/ios/tvs-selfsign-$VERSION.ipa" "tvs-selfsign-$VERSION.ipa"
-collect "$SRC/build/macos/tvs-$VERSION.dmg" "tvs-$VERSION.dmg"
+for arch in arm64 x86_64; do
+  collect "$SRC/build/macos/tvs-$VERSION-$arch.dmg" "tvs-$VERSION-$arch.dmg"
+done
 for abi in arm64-v8a armeabi-v7a x86_64; do
   collect "$SRC/build/app/outputs/flutter-apk/app-$abi-release.apk" "tvs-$VERSION-$abi.apk"
 done
@@ -76,7 +78,8 @@ import hashlib, io, json, os, sys
 stage, version, out = sys.argv[1], sys.argv[2], sys.argv[3]
 kinds = {
     f'tvs-selfsign-{version}.ipa': 'ipa',
-    f'tvs-{version}.dmg': 'dmg',
+    f'tvs-{version}-arm64.dmg': 'dmg',
+    f'tvs-{version}-x86_64.dmg': 'dmg-intel',
 }
 for abi in ('arm64-v8a', 'armeabi-v7a', 'x86_64'):
     kinds[f'tvs-{version}-{abi}.apk'] = abi
@@ -123,9 +126,10 @@ labels = {
     'x86_64': 'Android（x86_64 模拟器 / 部分盒子）',
     'ipa': 'iOS / iPadOS（自签名）',
     'dmg': 'macOS（Apple Silicon）',
+    'dmg-intel': 'macOS（Intel）',
 }
 rows = ['', '## 下载', '', NOTICE, '', '| 平台 | 文件 / 下载线路 | SHA-256 |', '| --- | --- | --- |']
-for kind in ('arm64-v8a', 'armeabi-v7a', 'x86_64', 'ipa', 'dmg'):
+for kind in ('arm64-v8a', 'armeabi-v7a', 'x86_64', 'ipa', 'dmg', 'dmg-intel'):
     if kind not in files:
         continue
     item = files[kind]

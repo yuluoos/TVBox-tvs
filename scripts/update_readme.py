@@ -9,7 +9,7 @@ import io
 import json
 import re
 import sys
-from download_links import download_url, markdown_links
+from download_links import download_url, markdown_links, MAC_LABELS
 
 REPO = 'yuluoos/TVBox-tvs'
 ABI_LABELS = ['arm64-v8a', 'armeabi-v7a', 'x86_64']
@@ -31,9 +31,11 @@ def build_download_section(version, files):
             f'| iOS / iPadOS | {markdown_links(version, files["ipa"]["name"], "自签名 IPA（GitHub）")} '
             '| 需自行签名侧载（如爱思、巨魔、AltStore、自签 API） |'
         )
-    if 'dmg' in files:
+    for kind, label in MAC_LABELS.items():
+        if kind not in files:
+            continue
         rows.append(
-            f'| macOS（Apple Silicon） | {markdown_links(version, files["dmg"]["name"], "DMG（GitHub）")} '
+            f'| macOS（{label}） | {markdown_links(version, files[kind]["name"], "DMG（GitHub）")} '
             '| 首次打开需在「隐私与安全性」中放行 |'
         )
     return f'## 下载（最新版 {version}）\n\n' + '\n'.join(rows) + '\n'
@@ -95,12 +97,13 @@ def main():
     if apk_rows:
         text = replace_rows(text, '### Android（APK）', apk_rows)
 
-    if 'dmg' in files:
-        item = files['dmg']
-        text = replace_rows(text, '### macOS（DMG）', [
-            f'| {version} (build {build}) | [{item["name"]}]({download_url(version, item["name"])}) '
-            f'| {item["size"]} MB | `{item["sha256"]}` | {date} |'
-        ])
+    mac_rows = [
+        f'| {version} (build {build}) | [{files[kind]["name"]}]({download_url(version, files[kind]["name"])}) '
+        f'| {files[kind]["size"]} MB | `{files[kind]["sha256"]}` | {date} |'
+        for kind in MAC_LABELS if kind in files
+    ]
+    if mac_rows:
+        text = replace_rows(text, '### macOS（DMG）', mac_rows)
 
     marker = re.search(r'^### \d+\.\d+\.\d+ 更新内容$', text, re.M)
     if not marker:

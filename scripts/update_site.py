@@ -11,7 +11,7 @@ import io
 import json
 import re
 import sys
-from download_links import download_url, html_mirrors, NOTICE
+from download_links import download_url, html_mirrors, NOTICE, ANDROID_UPGRADE, MAC_LABELS
 
 REPO = 'yuluoos/TVBox-tvs'
 ABI_LABELS = ['arm64-v8a', 'armeabi-v7a', 'x86_64']
@@ -33,6 +33,7 @@ def build_block(version, files):
         cards.append(
             '  <div class="card">\n'
             '    <h3>Android / Android TV / 电视盒子</h3>\n'
+            f'    <p><strong>Android 升级须知</strong>　{ANDROID_UPGRADE}</p>\n'
             '    <p>绝大多数手机与盒子选 arm64-v8a；最低 Android 7.0</p>\n'
             f'    <a class="btn" href="{download_url(version, files["arm64-v8a"]["name"])}">GitHub 下载 APK (arm64-v8a)</a>'
             f'{html_mirrors(version, files["arm64-v8a"])}'
@@ -50,13 +51,16 @@ def build_block(version, files):
             '  </div>'
         )
 
-    if 'dmg' in files:
+    for kind, label in MAC_LABELS.items():
+        if kind not in files:
+            continue
+        item = files[kind]
         cards.append(
             '  <div class="card">\n'
-            '    <h3>macOS（Apple Silicon）</h3>\n'
-            '    <p>首次打开需在「隐私与安全性」中放行；仅 arm64</p>\n'
-            f'    <a class="btn" href="{download_url(version, files["dmg"]["name"])}">GitHub 下载 DMG</a>\n'
-            f'{html_mirrors(version, files["dmg"])}\n'
+            f'    <h3>macOS（{label}）</h3>\n'
+            '    <p>首次打开需在「隐私与安全性」中放行</p>\n'
+            f'    <a class="btn" href="{download_url(version, item["name"])}">GitHub 下载 DMG</a>\n'
+            f'{html_mirrors(version, item)}\n'
             '  </div>'
         )
 
