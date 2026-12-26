@@ -8,16 +8,16 @@
 >
 > A TVBox-style shell media player built with Flutter for Android TV, iOS and macOS — no built-in content, bring your own subscription and live sources.
 
-## 下载（最新版 1.2.11）
+## 下载（最新版 1.3.0）
 
 | 平台 | 下载 | 说明 |
 | --- | --- | --- |
-| Android / TV（arm64-v8a） | [GitHub 原链](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-arm64-v8a.apk) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-arm64-v8a.apk) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-arm64-v8a.apk) | 绝大多数手机与电视盒子 |
-| Android / TV（armeabi-v7a） | [GitHub 原链](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-armeabi-v7a.apk) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-armeabi-v7a.apk) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-armeabi-v7a.apk) | 按设备架构选择 |
-| Android / TV（x86_64） | [GitHub 原链](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-x86_64.apk) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-x86_64.apk) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-x86_64.apk) | 按设备架构选择 |
-| iOS / iPadOS | [自签名 IPA（GitHub）](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-selfsign-1.2.11.ipa) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-selfsign-1.2.11.ipa) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-selfsign-1.2.11.ipa) | 需自行签名侧载（如爱思、巨魔、AltStore、自签 API） |
-| macOS（Apple Silicon） | [DMG（GitHub）](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-arm64.dmg) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-arm64.dmg) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-arm64.dmg) | 首次打开需在「隐私与安全性」中放行 |
-| macOS（Intel） | [DMG（GitHub）](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-x86_64.dmg) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-x86_64.dmg) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-x86_64.dmg) | 首次打开需在「隐私与安全性」中放行 |
+| Android / TV（arm64-v8a） | [GitHub 原链](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64-v8a.apk) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64-v8a.apk) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64-v8a.apk) | 绝大多数手机与电视盒子 |
+| Android / TV（armeabi-v7a） | [GitHub 原链](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-armeabi-v7a.apk) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-armeabi-v7a.apk) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-armeabi-v7a.apk) | 按设备架构选择 |
+| Android / TV（x86_64） | [GitHub 原链](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.apk) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.apk) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.apk) | 按设备架构选择 |
+| iOS / iPadOS | [自签名 IPA（GitHub）](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-selfsign-1.3.0.ipa) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-selfsign-1.3.0.ipa) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-selfsign-1.3.0.ipa) | 需自行签名侧载（如爱思、巨魔、AltStore、自签 API） |
+| macOS（Apple Silicon） | [DMG（GitHub）](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64.dmg) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64.dmg) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64.dmg) | 首次打开需在「隐私与安全性」中放行 |
+| macOS（Intel） | [DMG（GitHub）](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.dmg) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.dmg) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.dmg) | 首次打开需在「隐私与安全性」中放行 |
 
 GitHub 下载慢时可尝试表中的第三方加速；速度因地区和运营商而异，失败可切换线路。下载后请核对文末 SHA-256。
 
@@ -133,7 +133,7 @@ TVBox、tvbox 类客户端、空壳播放器、聚合播放器、电视盒子应
 
 | 版本 | 文件 | 大小 | SHA-256 | 打包日期 |
 | --- | --- | --- | --- | --- |
-| 1.2.11 (build 4) | [tvs-selfsign-1.2.11.ipa](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-selfsign-1.2.11.ipa) | 34 MB | `35c241ffe2c4c0a1e56c68ceb2133e1657cfc2b586e7ee98f5e2841ac3a7aa1e` | 2026-12-26 |
+| 1.3.0 (build 5) | [tvs-selfsign-1.3.0.ipa](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-selfsign-1.3.0.ipa) | 34 MB | `d11fcebbaad64d53807cffb39c12a32953442c396efaa71bb871718d657ec8e0` | 2026-12-27 |
 
 - IPA 为自签名（selfsign）Release 构建
 - 每个发布版本均对应一个 git tag
@@ -145,9 +145,9 @@ TVBox、tvbox 类客户端、空壳播放器、聚合播放器、电视盒子应
 
 | 版本 | ABI | 文件 | 大小 | SHA-256 | 打包日期 |
 | --- | --- | --- | --- | --- | --- |
-| 1.2.11 (build 4，versionCode 2004) | arm64-v8a | [tvs-1.2.11-arm64-v8a.apk](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-arm64-v8a.apk) | 32 MB | `52821ede7b3a2cf042f1c3e45a53baeb72aa6a2453eab1b7ec646b21ba29c522` | 2026-12-26 |
-| 1.2.11 (build 4，versionCode 1004) | armeabi-v7a | [tvs-1.2.11-armeabi-v7a.apk](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-armeabi-v7a.apk) | 31 MB | `fff736398fea5e02252c42174ff21b9b5c76b6a1de92ac132a847eaf7f5683d8` | 2026-12-26 |
-| 1.2.11 (build 4，versionCode 4004) | x86_64 | [tvs-1.2.11-x86_64.apk](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-x86_64.apk) | 34 MB | `8d93b0b4d0f918d75769f4a456c686fa0780f5fe4381a3b4cccd8a63e5b56254` | 2026-12-26 |
+| 1.3.0 (build 5，versionCode 2005) | arm64-v8a | [tvs-1.3.0-arm64-v8a.apk](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64-v8a.apk) | 32 MB | `de2caf6a6bb6067922ec94df1f8cb62b7c68c55b7dfba9e7f6079e54335a1371` | 2026-12-27 |
+| 1.3.0 (build 5，versionCode 1005) | armeabi-v7a | [tvs-1.3.0-armeabi-v7a.apk](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-armeabi-v7a.apk) | 31 MB | `1afa7fdb52bdd368aa2c81ac7b1877b512e6c4c9bf0ac6dd5f8acf658a0d9f7d` | 2026-12-27 |
+| 1.3.0 (build 5，versionCode 4005) | x86_64 | [tvs-1.3.0-x86_64.apk](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.apk) | 34 MB | `561631eb03646cffe783ee829a612b3cb34231961a293e62e97e8085bc942a5e` | 2026-12-27 |
 
 - 最低支持 Android 7.0（API 24），targetSdk 36
 - APK 为 Release 构建，使用调试密钥签名，仅供侧载安装
@@ -158,18 +158,17 @@ TVBox、tvbox 类客户端、空壳播放器、聚合播放器、电视盒子应
 
 | 版本 | 文件 | 大小 | SHA-256 | 打包日期 |
 | --- | --- | --- | --- | --- |
-| 1.2.11 (build 4) | [tvs-1.2.11-arm64.dmg](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-arm64.dmg) | 37 MB | `a5345270ff443fadba8e1259ff4abc920c0a0483e64b66a043482e806b53468e` | 2026-12-26 |
-| 1.2.11 (build 4) | [tvs-1.2.11-x86_64.dmg](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.11/tvs-1.2.11-x86_64.dmg) | 41 MB | `8f8d128947c799e2965f2ad443fb2315c3b64f1116aff7023c32ba83aba9a846` | 2026-12-26 |
+| 1.3.0 (build 5) | [tvs-1.3.0-arm64.dmg](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64.dmg) | 37 MB | `d0a1603eec16a8ea4b60ba28dd0fc2dc9e6e25fc404ff51c5b120bd42e4d1116` | 2026-12-27 |
+| 1.3.0 (build 5) | [tvs-1.3.0-x86_64.dmg](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.dmg) | 41 MB | `907f7b75e824aeaee1176069b662cb6495ff063b4d50c16727c173e1c9c5390c` | 2026-12-27 |
 
 - M 系列 Mac 下载 arm64 DMG，Intel Mac 下载 x86_64 DMG。两者均内置对应架构的 Node 运行时。
 - 内置脚本运行时按 macOS 13 构建，建议使用 macOS 13 或更高版本。DMG 挂载需要 macOS 10.15 或更高版本。
 - 应用为 ad-hoc 自签名，首次打开会被 Gatekeeper 拦截；请在「访达」中右键点击 → 打开，或到「系统设置 → 隐私与安全性」中允许
 
-### 1.2.11 更新内容
+### 1.3.0 更新内容
 
-- 更新手机、平板、电视和 Mac 的首页、分类、搜索及播放界面。搜索时可同时查看本地和在线片名建议。
-- 修复电视端从分类和直播页面返回时遥控器焦点丢失的问题，优化选集操作和弹幕显示，减少滚动闪烁。
-- 改进点播在切回前台、网络中断和长时间暂停后的播放恢复。竖屏视频可预加载下一集，修复 iOS 上偶发的画面停住、进度仍在走的问题。
-- 优化网盘播放缓冲和解码恢复，保留百度网盘视频接近片尾时的续播位置。改进 Mac 上 HLS 直播启动及中断后的恢复。
-- 优化长歌名显示，修复歌词滚动时点击定位不准的问题。
+- 直播会记住每个频道上次播放成功的线路。再次打开时优先使用这条线路，若播放失败，会从第一条线路开始依次尝试。
+- 修复部分 Android TV 和电视盒子播放直播或点播时，视频画面被界面遮挡的问题。
+- 修复退出直播全屏后，频道预览偶尔黑屏的问题。
+- 修复手机端直播频道列表底部被悬浮导航栏遮挡的问题，最后几个频道也能完整显示。
 - **Android 升级须知**　官方 1.2.8 起使用同一签名，可覆盖安装并保留本地数据。1.2.7 及更早官方版本的签名密钥已丢失，升级前请先保存订阅地址和需要保留的信息，再卸载旧版、安装新版。卸载会清除本机订阅配置、播放记录和设置。
